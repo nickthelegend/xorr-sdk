@@ -26,7 +26,7 @@ export class XorrClient {
     this.clientId = config.clientId;
     this.clientSecret = config.clientSecret;
     this.baseUrl = (config.baseUrl ?? DEFAULT_BASE_URL).replace(/\/+$/, "");
-    this.asset = config.asset ?? "USDT";
+    this.asset = config.asset ?? "USDC";
   }
 
   /** Create a BNPL checkout session. Returns a `checkoutUrl` to open/redirect the shopper to. */

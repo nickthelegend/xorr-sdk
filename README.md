@@ -32,7 +32,7 @@ const xorr = new XorrClient({
 
 // e.g. inside POST /api/xorr-checkout
 const { checkoutUrl, billHash } = await xorr.createCheckout({
-  amount: 49.99,          // in USDT
+  amount: 49.99,          // in USDC
   orderId: "cart_8842",
   description: "Sneakers x1",
 });

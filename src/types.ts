@@ -8,12 +8,12 @@ export interface XorrConfig {
   /** XORR API base URL. Defaults to the hosted gateway; point at your
    * self-hosted XORR core/merchant deployment in dev (e.g. http://localhost:3001). */
   baseUrl?: string;
-  /** Settlement asset. Defaults to `USDT`. */
+  /** Settlement asset. Defaults to `USDC`. */
   asset?: string;
 }
 
 export interface CreateCheckoutParams {
-  /** Amount due, in whole `asset` units (e.g. 49.99 USDT). */
+  /** Amount due, in whole `asset` units (e.g. 49.99 USDC). */
   amount: number;
   /** Your order/cart id — echoed back in the payment result. */
   orderId?: string;
